@@ -1,0 +1,31 @@
+# 依赖
+node_modules/
+
+# 本地配置（含 SendKey，绝不入库）
+config.json
+
+# 运行数据与日志
+*.log
+*.log.*
+*.jsonl
+monitor_state.json
+monitor.heartbeat
+monitor.lock
+CONFIG_MISSING.txt
+latest_orders.json
+reco_cache.json
+all_orders.json
+all_positions.json
+recent_orders.json
+recent_positions.json
+review_detail.json
+backtest_detail.json
+positions_batch1.json
+
+# 没被 *.json 覆盖的例外：配置模板要入库
+!config.example.json
+
+# 备份与临时
+.backup*/
+*.bak
+console_test*.txt

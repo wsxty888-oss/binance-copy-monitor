@@ -1,0 +1,7 @@
+{
+  "leadId": "在这里填被跟交易员的 portfolioId",
+  "proxy": "",
+  "serverchanKey": "SCT在这里填你的SendKey",
+  "notifyEnabled": true,
+  "recoEnabled": true
+}
