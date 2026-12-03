@@ -1,4 +1,4 @@
-# 监控看门狗（供计划任务 BinanceMonitorGuard 调用）
+﻿# 监控看门狗（供计划任务 BinanceMonitorGuard 调用）
 # 作用：monitor.js 没在运行才启动；已在运行则什么都不做（避免重复拉起）
 # 注意：必须直接 Start-Process node.exe（实测 cmd 包装会被任务回收，直接 node 能存活）
 $ErrorActionPreference = 'SilentlyContinue'
